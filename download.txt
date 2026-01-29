@@ -1,0 +1,115 @@
+
+
+Question 01: File and Directory Management
+a) Create a directory named Exam_Linux.
+
+Command: mkdir Exam_Linux
+
+Definition: mkdir (Make Directory) creates a new empty folder.
+
+b) Create file1.txt, file2.txt, and file3.txt.
+
+Command: touch file1.txt file2.txt file3.txt
+
+Definition: touch is used to create new, empty files quickly.
+
+c) Copy all .txt files to Backup operating systems.
+
+Command:
+
+mkdir "Backup operating systems"
+
+cp *.txt "Backup operating systems/"
+
+Definition: cp (Copy) duplicates files. Using * acts as a wildcard to select all text files.
+
+d) Display files in a tree structure.
+
+Command: tree
+
+Definition: tree lists contents of directories in a visual, branching format.
+
+Question 02: File Content and Text Processing
+a) Add three specific lines to file1.txt.
+
+Command:
+
+Bash
+cat <<EOF > file1.txt
+Linux is a powerful OS.
+It supports multitasking.
+It is open-source.
+EOF
+Definition: cat with > redirects typed text into a file.
+
+b) Display the first two lines of file1.txt.
+
+Command: head -n 2 file1.txt
+
+Definition: head shows the top (beginning) part of a file.
+
+c) Count lines, words, and characters in file1.txt.
+
+Command: wc file1.txt
+
+Definition: wc (Word Count) calculates the total lines, words, and bytes.
+
+d) Combine three files into merged.txt.
+
+Command: cat file1.txt file2.txt file3.txt > merged.txt
+
+Definition: cat can join (concatenate) multiple files into one new file.
+
+Question 03: User, Permission, and Process Management
+a) Create a new user account named student1.
+
+Command: sudo adduser student1
+
+Definition: adduser adds a new user profile to the system. Requires sudo for admin rights.
+
+b) Set merged.txt permissions (Owner: read/write, Others: none).
+
+Command: chmod 600 merged.txt
+
+Definition: chmod (Change Mode) sets permissions. 600 means only the owner can read/write.
+
+c) List processes for your username.
+
+Command: ps -u $(whoami)
+
+Definition: ps (Process Status) displays currently active tasks for a specific user.
+
+d) Find the PID of bash and terminate it.
+
+Command:
+
+pgrep bash (Finds the ID)
+
+kill -9 [PID_Number]
+
+Definition: kill stops a process using its unique Process ID (PID).
+
+Question 04: System Information and Utilities
+a) Display date, time, and username.
+
+Command: date && whoami
+
+Definition: date shows the clock/calendar; whoami shows the logged-in user.
+
+b) Display OS kernel, version, and architecture.
+
+Command: uname -a
+
+Definition: uname (Unix Name) prints detailed hardware and software info.
+
+c) Find the location of the ls command.
+
+Command: which ls
+
+Definition: which locates the executable binary file of a command.
+
+d) Search for the word "root" in /etc/passwd.
+
+Command: grep "root" /etc/passwd
+
+Definition: grep searches for specific text strings within a file.
